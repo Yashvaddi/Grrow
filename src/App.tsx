@@ -1,24 +1,37 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import TickerTape from "./components/TickerTape";
+import GrowwHeader from "./components/GrowwHeader";
+import StocksPage from "./pages/Stocks";
+import MutualFunds from "./pages/MutualFunds";
+import GrowwFooter from "./components/GrowwFooter";
+import "./App.css";
+
+type Page = "stocks" | "mutualfunds" | "fno" | "bonds";
 
 function App() {
+  const [page, setPage] = useState<Page>("stocks");
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-root">
+      <GrowwHeader activePage={page} setActivePage={setPage} />
+      <TickerTape />
+      <div className="app-body">
+        {page === "stocks" && <StocksPage />}
+        {page === "mutualfunds" && <MutualFunds />}
+        {page === "fno" && (
+          <div style={{ padding: 48, textAlign: "center", color: "#767676" }}>
+            <div style={{ fontSize: 48, marginBottom: 12 }}>📊</div>
+            <h3 style={{ fontSize: 20, fontWeight: 600, color: "#1e1e1e" }}>F&O coming soon</h3>
+          </div>
+        )}
+        {page === "bonds" && (
+          <div style={{ padding: 48, textAlign: "center", color: "#767676" }}>
+            <div style={{ fontSize: 48, marginBottom: 12 }}>📜</div>
+            <h3 style={{ fontSize: 20, fontWeight: 600, color: "#1e1e1e" }}>Bonds coming soon</h3>
+          </div>
+        )}
+      </div>
+      <GrowwFooter />
     </div>
   );
 }

@@ -2,42 +2,74 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <!-- Favicon / PWA -->
+    <link rel="icon" type="image/png" href="https://groww.in/groww-logo-270.png" />
+    <link rel="apple-touch-icon" href="https://groww.in/groww-logo-270.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- Viewport & Theme -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#00D09C" />
+
+    <!-- Primary SEO -->
+    <title>Groww – Stocks, Mutual Funds, F&amp;O | Invest Online</title>
+    <meta name="description" content="Invest in Stocks, Mutual Funds, F&amp;O, and Bonds on Groww. Track your portfolio, explore top gainers, view holdings, and start investing with zero commission." />
+    <meta name="keywords" content="Groww, stocks, mutual funds, F&amp;O, invest online, NSE, BSE, portfolio, SIP, equity, Nifty, Sensex" />
+    <meta name="author" content="Groww" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://groww.in/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://groww.in/" />
+    <meta property="og:site_name" content="Groww" />
+    <meta property="og:title" content="Groww – Stocks, Mutual Funds, F&amp;O | Invest Online" />
+    <meta property="og:description" content="Invest in Stocks, Mutual Funds, F&amp;O and Bonds on Groww. Track portfolio, explore top gainers, and start investing." />
+    <meta property="og:image" content="https://groww.in/groww-logo-270.png" />
+    <meta property="og:image:width" content="270" />
+    <meta property="og:image:height" content="270" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@GrowwApp" />
+    <meta name="twitter:title" content="Groww – Stocks, Mutual Funds, F&amp;O | Invest Online" />
+    <meta name="twitter:description" content="Invest in Stocks, Mutual Funds, F&amp;O and Bonds on Groww. Track portfolio and start investing." />
+    <meta name="twitter:image" content="https://groww.in/groww-logo-270.png" />
+
+    <!-- Structured Data: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Groww",
+      "url": "https://groww.in",
+      "logo": "https://groww.in/groww-logo-270.png",
+      "sameAs": [
+        "https://twitter.com/GrowwApp",
+        "https://www.facebook.com/GrowwApp",
+        "https://www.instagram.com/groww_official"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: WebSite + Searchbox -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Groww",
+      "url": "https://groww.in",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://groww.in/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>
